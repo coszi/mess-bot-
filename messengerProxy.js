@@ -6,7 +6,7 @@ const messengerProxyUsage = require("./messengerProxyUsage");
 
 let verificationPromise = null;
 let verifiedProxyUrl = null;
-let messengerProxyEnabled = true;
+let messengerProxyEnabled = false;
 
 function setMessengerProxyEnabled(enabled) {
   messengerProxyEnabled = enabled !== false;
